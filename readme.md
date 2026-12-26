@@ -45,7 +45,7 @@ qrng_app/
 * Renders the output card (value, qubit count, approach, and backend name), the circuit diagram, Bloch sphere plots, and shot counts.
 
 ### `qrng.py` (Quantum Engine & Visualization)
-* `required_qubits(min_val, max_val)`: Computes $\max(1, \lceil \log_2(\text{span}) \rceil)$ for $span =max\_val   - min\_val + 1$.
+* `required_qubits(min_val, max_val)`: Computes $\max(1, \lceil \log_2(\text{span}) \rceil)$ for $span =max_val   - min_val + 1$.
 * `build_qrng_circuit(num_qubits)`: Builds an `H` -> `barrier` -> `measure` circuit.
 * `map_bits_to_range(bitstring, min_val, span)`: Implements rejection sampling (`None` if `value >= span`, else `min_val + value`), with a bounded retry loop (`max_attempts`) and a modulo fallback if all attempts are rejected.
 * **Approach 1 (`approach_1`) — Single Qubit + Shot Memory:** Runs a 1-qubit circuit with `shots = n_qubits` and `memory=True`, concatenates per-shot bits into a bitstring, and maps to the range.
