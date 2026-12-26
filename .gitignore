@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & packaging
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Streamlit local secrets and config overrides
+.streamlit/secrets.toml
+
+# Environment variables & API tokens
+.env
+.env.*
+!.env.example
+
+# Jupyter / notebooks (if experimenting alongside the app)
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs & temporary artifacts
+*.log
+*.tmp
